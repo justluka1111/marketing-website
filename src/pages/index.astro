@@ -1,16 +1,55 @@
 ---
+import Layout from '../layouts/Layout.astro';
 
+const title = "Digital Agency - Modern Web Solutions";
+const description = "We create stunning, high-performance websites and digital experiences that drive results. Professional web design and development services.";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title={title} description={description}>
+	<section class="hero">
+		<h1>Welcome to Digital Agency</h1>
+		<p>We craft exceptional digital experiences that drive growth and engagement for modern businesses.</p>
+		<a href="/contact" class="cta-button">Get Started</a>
+	</section>
+
+	<section>
+		<h2 class="text-center mb-4">Why Choose Us?</h2>
+		<div class="services-grid">
+			<div class="service-card">
+				<h3>Expert Design</h3>
+				<p>Beautiful, user-centered designs that convert visitors into customers.</p>
+			</div>
+			<div class="service-card">
+				<h3>Fast Performance</h3>
+				<p>Optimized websites that load quickly and perform exceptionally.</p>
+			</div>
+			<div class="service-card">
+				<h3>SEO Optimized</h3>
+				<p>Built with search engines in mind to help you rank higher.</p>
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<h2 class="text-center mb-4">Our Process</h2>
+		<p class="text-center mb-4">We follow a proven methodology to deliver outstanding results:</p>
+		<div class="services-grid">
+			<div class="service-card">
+				<h3>Discovery</h3>
+				<p>Understanding your business goals and target audience.</p>
+			</div>
+			<div class="service-card">
+				<h3>Design</h3>
+				<p>Creating wireframes and visual designs that align with your brand.</p>
+			</div>
+			<div class="service-card">
+				<h3>Development</h3>
+				<p>Building robust, scalable solutions with modern technologies.</p>
+			</div>
+			<div class="service-card">
+				<h3>Launch</h3>
+				<p>Deploying your website and providing ongoing support.</p>
+			</div>
+		</div>
+	</section>
+</Layout>

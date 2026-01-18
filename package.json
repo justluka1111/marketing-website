@@ -10,5 +10,8 @@
   },
   "dependencies": {
     "astro": "^5.16.11"
+  },
+  "devDependencies": {
+    "semver": "^7.7.3"
   }
 }
